@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Галерея артефактов</title>
+  <meta name="description" content="Интерактивная галерея керамики и минералов с поиском по категориям.">
+  <meta name="keywords" content="галерея, артефакты, керамика, минералы">
+  <meta property="og:title" content="Галерея артефактов">
+  <meta property="og:description" content="Интерактивная галерея керамики и минералов.">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="./assets/favicon-Z9EVKLmO.svg" type="image/svg+xml">
+  <script type="module" crossorigin src="./assets/index-BlVP5F_f.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CHQ7XDyO.css">
+</head>
+<body>
+  <main>
+    <h1>Галерея артефактов</h1>
+    <button id="theme" type="button" aria-pressed="false">Тёмная тема</button>
+    <form id="add-form" novalidate>
+      <label>Название <input name="title" required></label>
+      <label>Категория <input name="category" required></label>
+      <label>URL изображения <input name="image" type="url" required></label>
+      <button>Добавить артефакт</button>
+    </form>
+    <p id="banner" role="alert" hidden></p>
+    <label>Поиск по категории <input id="search" type="search"></label>
+    <nav id="categories" aria-label="Категории"></nav>
+    <p id="count" aria-live="polite"></p>
+    <section id="gallery" aria-label="Артефакты"></section>
+  </main>
+  <dialog id="details" aria-labelledby="detail-title">
+    <h2 id="detail-title"></h2>
+    <img id="detail-image" alt="">
+    <p id="detail-category"></p>
+    <form method="dialog"><button>Закрыть</button></form>
+  </dialog>
+</body>
+</html>
