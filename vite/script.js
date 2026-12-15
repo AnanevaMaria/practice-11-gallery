@@ -132,7 +132,6 @@ form.addEventListener("submit", event => {
 });
 
 search.addEventListener("input", filterCards);
-details.addEventListener("close", () => get("detail-image").removeAttribute("src"));
 get("theme").addEventListener("click", event => {
   const dark = document.body.classList.toggle("dark-theme");
   event.currentTarget.setAttribute("aria-pressed", String(dark));
